@@ -1,0 +1,20 @@
+===================================================================
+CÓMO CONVERTIR ESTA PÁGINA EN APP EN TU CELULAR (SIN CAMBIAR INDEX)
+===================================================================
+
+Tu archivo index.html está 100% intacto (no se modificó ni una línea).
+
+OPCIÓN A: INSTALAR COMO APP WEB (PWA) CON ICONO EN PANTALLA (RECOMENDADO)
+1. Descomprime este ZIP en tu computadora.
+2. Sube la carpeta completa (index.html, manifest.json, sw.js, icon-192.png, icon-512.png)
+   a Netlify Drop (https://app.netlify.com/drop) o GitHub Pages.
+3. Abre el enlace generado desde el navegador de tu celular:
+   - En Android (Chrome): Toca los 3 puntos arriba a la derecha -> "Agregar a la pantalla principal" / "Instalar aplicación".
+   - En iPhone (Safari): Toca el botón Compartir (cuadrado con flecha) -> "Agregar a inicio".
+4. ¡Listo! Se instalará como una app independiente sin barra de navegador y guardará tus datos en el teléfono.
+
+OPCIÓN B: GENERAR UN ARCHIVO .APK REAL PARA ANDROID (SIN PROGRAMAR)
+1. Sube la carpeta descomprimida a Netlify Drop para obtener tu enlace HTTPS.
+2. Entra a https://www.pwabuilder.com/ desde tu PC, pega tu enlace y haz clic en "Package for Stores" -> Android -> Download.
+   (Nota: Si PWABuilder pide enlazar el manifest en el HTML, o si prefieres no tocar index.html,
+   puedes usar WebIntoApp.com pegando tu enlace HTTPS para descargar el .APK directamente sin tocar el código).
